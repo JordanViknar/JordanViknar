@@ -16,9 +16,9 @@
 <div align="center">
   <br>
   
-  [![JordanViknar's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=JordanViknar&show_icons=true&theme=gruvbox)](https://github.com/pranesh-2005/github-readme-stats-fast)
+  [![JordanVKN's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=JordanViknar&show_icons=true&theme=gruvbox)](https://github.com/pranesh-2005/github-readme-stats-fast)
 
-  ### I'm JordanViknar, a software engineering student from France with a love for all things computing.
+  ### I'm JordanVKN, a software engineering student from France with a love for all things computing.
 
 </div>
 
@@ -30,13 +30,13 @@
   <table align="center">
     <tr>
       <td valign="top">
-        <img alt="Syntax" src="https://go-skill-icons.vercel.app/api/icons?i=html,css,scss,md,bash&perline=3&titles=true">
+        <img alt="Syntax" src="https://skillicons.dev/icons?i=html,css,scss,md,bash&perline=3&titles=true">
       </td>
       <td valign="top">
-        <img alt="Languages" src="https://go-skill-icons.vercel.app/api/icons?i=rust,python,java,ts,js,php,c,cpp,cs,kotlin,scala,lua,luau&perline=4&titles=true">
+        <img alt="Languages" src="https://skillicons.dev/icons?i=rust,python,java,ts,js,php,c,cpp,cs,kotlin,scala,lua,luau&perline=4&titles=true">
       </td>
       <td valign="top">
-        <img alt="Tools" src="https://go-skill-icons.vercel.app/api/icons?i=arch,linux,vscode,git,githubactions,docker,spring,gtk,qt,arduino&perline=4&titles=true">
+        <img alt="Tools" src="https://skillicons.dev/icons?i=arch,linux,vscode,git,githubactions,docker,spring,gtk,qt,arduino,angular&perline=4&titles=true">
       </td>
     </tr>
   </table>
